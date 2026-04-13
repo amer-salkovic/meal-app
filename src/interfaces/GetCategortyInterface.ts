@@ -1,6 +1,7 @@
-import {ApiUrlInterface} from "./ApiUrlInterface";
+export interface GetCategortyInterface {
+    data: {
+        param: 'a' | 'c' | 'i',
+        value: string
+    }
 
-export interface CategortyInterface extends ApiUrlInterface{
-    param: 'a'|'c'|'i',
-    value:string
 }
